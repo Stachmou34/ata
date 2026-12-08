@@ -1,6 +1,6 @@
 {
   "_lisezmoi": "Donnees des lignes ferry vers Marseille et Sete. Le tableau 'departs' est alimente automatiquement par .github/scripts/maj-traversees.py depuis la grille horaire officielle de Corsica Linea. Les departs des autres compagnies peuvent etre ajoutes a la main : mettez-leur un champ 'source' different de 'corsica-linea', le script ne les touchera pas. 'apiDeparts' permet en plus de brancher une source externe interrogee a l'affichage.",
-  "maj": "2026-12-07",
+  "maj": "2026-12-08",
   "ports": {
     "marseille": {
       "fr": "Marseille",
@@ -463,11 +463,41 @@
       "source": "corsica-linea"
     },
     {
+      "de": "alger",
+      "vers": "marseille",
+      "depart": "2027-02-03T10:00",
+      "arrivee": "2027-02-04T16:00",
+      "duree": "30 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
       "de": "tunis",
       "vers": "marseille",
       "depart": "2027-02-07T15:00",
       "arrivee": "2027-02-08T16:00",
       "duree": "25 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
+      "de": "alger",
+      "vers": "sete",
+      "depart": "2027-02-10T10:00",
+      "arrivee": "2027-02-11T09:00",
+      "duree": "23 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
+      "de": "bejaia",
+      "vers": "marseille",
+      "depart": "2027-02-12T12:00",
+      "arrivee": "2027-02-13T11:00",
+      "duree": "23 h",
       "navire": "Jean Nicoli",
       "compagnie": "corsica-linea",
       "source": "corsica-linea"
@@ -483,11 +513,41 @@
       "source": "corsica-linea"
     },
     {
+      "de": "alger",
+      "vers": "marseille",
+      "depart": "2027-02-17T10:00",
+      "arrivee": "2027-02-18T16:00",
+      "duree": "30 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
       "de": "tunis",
       "vers": "marseille",
       "depart": "2027-02-21T15:00",
       "arrivee": "2027-02-22T16:00",
       "duree": "25 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
+      "de": "alger",
+      "vers": "sete",
+      "depart": "2027-02-24T10:00",
+      "arrivee": "2027-02-25T09:00",
+      "duree": "23 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
+      "de": "bejaia",
+      "vers": "marseille",
+      "depart": "2027-02-26T12:00",
+      "arrivee": "2027-02-27T11:00",
+      "duree": "23 h",
       "navire": "Jean Nicoli",
       "compagnie": "corsica-linea",
       "source": "corsica-linea"
@@ -503,6 +563,16 @@
       "source": "corsica-linea"
     },
     {
+      "de": "alger",
+      "vers": "marseille",
+      "depart": "2027-03-03T10:00",
+      "arrivee": "2027-03-04T16:00",
+      "duree": "30 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
       "de": "tunis",
       "vers": "marseille",
       "depart": "2027-03-07T15:00",
@@ -513,11 +583,41 @@
       "source": "corsica-linea"
     },
     {
+      "de": "alger",
+      "vers": "sete",
+      "depart": "2027-03-10T10:00",
+      "arrivee": "2027-03-11T09:00",
+      "duree": "23 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
+      "de": "bejaia",
+      "vers": "marseille",
+      "depart": "2027-03-12T12:00",
+      "arrivee": "2027-03-13T11:00",
+      "duree": "23 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
       "de": "tunis",
       "vers": "marseille",
       "depart": "2027-03-14T20:00",
       "arrivee": "2027-03-15T20:00",
       "duree": "24 h",
+      "navire": "Jean Nicoli",
+      "compagnie": "corsica-linea",
+      "source": "corsica-linea"
+    },
+    {
+      "de": "alger",
+      "vers": "marseille",
+      "depart": "2027-03-17T10:00",
+      "arrivee": "2027-03-18T16:00",
+      "duree": "30 h",
       "navire": "Jean Nicoli",
       "compagnie": "corsica-linea",
       "source": "corsica-linea"
