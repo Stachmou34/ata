@@ -58,10 +58,10 @@ PAYS = [
     ),
 ]
 
-TARIFS = [(u"≤ 30 CV", u"30", u"140 €", u"4,67 €"),
-          (u"≤ 30 CV", u"90", u"340 €", u"3,78 €"),
-          (u"> 30 CV", u"30", u"150 €", u"5,00 €"),
-          (u"> 30 CV", u"90", u"370 €", u"4,11 €")]
+TARIFS = [(u"≤ 30 CV", u"30", u"176,90 €", u"5,90 €"),
+          (u"≤ 30 CV", u"90", u"378,05 €", u"4,20 €"),
+          (u"> 30 CV", u"30", u"204,01 €", u"6,80 €"),
+          (u"> 30 CV", u"90", u"405,30 €", u"4,50 €")]
 
 
 # --------------------------------------------------------------------------
@@ -74,11 +74,11 @@ def textes_fr(c):
         lang="fr-FR", dir="ltr", locale="fr_FR", pfx="", home="/",
         other="ar/" + c["slug"], otherlang="ar", langlabel=u"🇸🇦 العربية",
         canonical="https://aman-frontiere.com/" + c["slug"],
-        title=u"Assurance frontière %s dès 140 € | Aman Frontière" % p["nom"],
-        desc=u"Assurance frontière %s : voiture %s en France dès 140 € les 30 jours, "
-             u"soit 4,67 €/jour. Attestation immédiate par e-mail, France et Europe."
+        title=u"Assurance frontière %s dès 176,90 € | Aman Frontière" % p["nom"],
+        desc=u"Assurance frontière %s : voiture %s en France dès 176,90 € les 30 jours, "
+             u"soit 5,90 €/jour. Attestation immédiate par e-mail, France et Europe."
              % (p["nom"], p["adj"]),
-        ogtitle=u"Assurance frontière %s — voiture %s en France dès 140 €" % (p["nom"], p["adj"]),
+        ogtitle=u"Assurance frontière %s — voiture %s en France dès 176,90 €" % (p["nom"], p["adj"]),
         brandalt=u"Aman Frontière — assurance en toute confiance, sans frontière",
         homelabel=u"Aman Frontière — accueil",
         navcta=u"Souscrire",
@@ -87,8 +87,8 @@ def textes_fr(c):
         h1=u"Assurance frontière %s" % p["nom"],
         lead=u"Votre voiture est immatriculée %s et vous arrivez en France&nbsp;? Elle doit "
              u"être assurée dès sa sortie du bateau. Nous délivrons votre assurance "
-             u"frontière <strong>à partir de 140&nbsp;€ les 30 jours</strong>, soit "
-             u"4,67&nbsp;€ par jour, avec l'attestation par e-mail immédiatement après le "
+             u"frontière <strong>à partir de 176,90&nbsp;€ les 30 jours</strong>, soit "
+             u"5,90&nbsp;€ par jour, avec l'attestation par e-mail immédiatement après le "
              u"paiement." % (u"au " + p["nom"] if c["cle"] == "maroc" else u"en " + p["nom"]),
         cta1=u"⚡ Souscrire mon assurance frontière",
 
@@ -158,7 +158,7 @@ def textes_fr(c):
             u"Deux durées sont disponibles. <strong>30 jours</strong> convient aux séjours "
             u"d'été et aux vacances familiales. <strong>90 jours</strong> couvre un séjour "
             u"long sans renouvellement, et revient nettement moins cher au jour&nbsp;: "
-            u"3,78&nbsp;€ contre 4,67&nbsp;€.",
+            u"4,20&nbsp;€ contre 5,90&nbsp;€.",
             u"Vous choisissez la date et l'heure de prise d'effet au moment de la "
             u"souscription. Vous pouvez donc souscrire avant d'embarquer et faire démarrer le "
             u"contrat le jour de votre arrivée&nbsp;: c'est ce que nous recommandons.",
@@ -225,7 +225,7 @@ def textes_fr(c):
             (u"Mon assurance %s est-elle valable en France ?" % p["adj"],
              u"Seulement si votre contrat prévoit une carte verte — le certificat international d'assurance — explicitement valable pour la France. La plupart des contrats souscrits sur place ne la prévoient pas. Vérifiez avant de partir : sans elle, il vous faut une assurance frontière."),
             (u"Combien coûte une assurance frontière %s ?" % p["nom"],
-             u"À partir de 140 € pour 30 jours, soit 4,67 € par jour, et 340 € pour 90 jours, soit 3,78 € par jour, pour un véhicule jusqu'à 30 CV. 150 € et 370 € au-delà de 30 CV. Prix TTC, tout compris, sans frais de dossier."),
+             u"À partir de 176,90 € pour 30 jours, soit 5,90 € par jour, et 378,05 € pour 90 jours, soit 4,20 € par jour, pour un véhicule jusqu'à 30 CV. 204,01 € et 405,30 € au-delà de 30 CV. Prix TTC, tout compris, sans frais de dossier."),
             (u"Puis-je souscrire avant de quitter %s ?" % (u"le Maroc" if c["cle"] == "maroc" else u"la Tunisie" if c["cle"] == "tunisie" else u"l'Algérie"),
              u"Oui, et c'est ce que nous recommandons. Vous choisissez la date de prise d'effet au moment de la souscription : faites-la démarrer le jour de votre débarquement."),
             (u"Quels documents faut-il fournir ?",
@@ -245,7 +245,7 @@ def textes_fr(c):
         ],
 
         cta_h=u"Votre voiture %s, assurée en quelques minutes" % p["adj"],
-        cta_p=u"Attestation immédiate par e-mail, 30 ou 90 jours, à partir de 140 €.",
+        cta_p=u"Attestation immédiate par e-mail, 30 ou 90 jours, à partir de 176,90 €.",
         cta_b=u"⚡ Souscrire en ligne",
 
         foot_nav=u"Navigation", foot_lang=u"Langue / اللغة",
@@ -270,10 +270,10 @@ def textes_ar(c):
         lang="ar", dir="rtl", locale="ar_AR", pfx="../", home="../",
         other="../" + c["slug"], otherlang="fr", langlabel=u"🇫🇷 Français",
         canonical="https://aman-frontiere.com/ar/" + c["slug"],
-        title=u"تأمين الحدود لـ%s ابتداءً من 140 € | أمان فرونتيير" % p["nom"],
-        desc=u"تأمين الحدود لـ%s: سيارتك %s في فرنسا ابتداءً من 140 € لمدة 30 يوماً، أي 4,67 € "
+        title=u"تأمين الحدود لـ%s ابتداءً من 176,90 € | أمان فرونتيير" % p["nom"],
+        desc=u"تأمين الحدود لـ%s: سيارتك %s في فرنسا ابتداءً من 176,90 € لمدة 30 يوماً، أي 5,90 € "
              u"في اليوم. شهادة فورية عبر البريد الإلكتروني، فرنسا وأوروبا." % (p["nom"], p["adj"]),
-        ogtitle=u"تأمين الحدود لـ%s — سيارتك %s في فرنسا ابتداءً من 140 €" % (p["nom"], p["adj"]),
+        ogtitle=u"تأمين الحدود لـ%s — سيارتك %s في فرنسا ابتداءً من 176,90 €" % (p["nom"], p["adj"]),
         brandalt=u"أمان فرونتيير",
         homelabel=u"أمان فرونتيير — الرئيسية",
         navcta=u"اكتتب الآن",
@@ -281,7 +281,7 @@ def textes_ar(c):
         crumb=u'<a href="../">الرئيسية</a> › تأمين الحدود لـ%s' % p["nom"],
         h1=u"تأمين الحدود لـ%s" % p["nom"],
         lead=u"سيارتك مسجّلة في %s وستصل إلى فرنسا؟ يجب أن تكون مؤمّنة فور خروجها من الباخرة. "
-             u"نصدر لك تأمين الحدود <strong>ابتداءً من 140 € لمدة 30 يوماً</strong>، أي 4,67 € "
+             u"نصدر لك تأمين الحدود <strong>ابتداءً من 176,90 € لمدة 30 يوماً</strong>، أي 5,90 € "
              u"في اليوم، مع الشهادة عبر البريد الإلكتروني فور الدفع." % p["nom"],
         cta1=u"⚡ اكتتب تأمين الحدود",
 
@@ -340,7 +340,7 @@ def textes_ar(c):
         s_duree=[
             u"هناك مدّتان متاحتان. <strong>30 يوماً</strong> تناسب إقامات الصيف والعطل "
             u"العائلية. <strong>90 يوماً</strong> تغطّي إقامة طويلة دون تجديد، وتكلّف أقل "
-            u"بكثير في اليوم: 3,78 € مقابل 4,67 €.",
+            u"بكثير في اليوم: 4,20 € مقابل 5,90 €.",
             u"أنت من يختار تاريخ وساعة بدء السريان عند الاكتتاب. يمكنك إذن الاكتتاب قبل "
             u"الإبحار وجعل العقد يبدأ يوم وصولك: هذا ما ننصح به.",
             u"للعلم: يمكن لسيارة مسجّلة في %s أن تسير في فرنسا حتى 6 أشهر دون تسجيل فرنسي، "
@@ -397,7 +397,7 @@ def textes_ar(c):
             (u"هل تأميني %s صالح في فرنسا؟" % p["adj"],
              u"فقط إذا كان عقدك ينصّ على بطاقة خضراء — شهادة التأمين الدولية — صالحة صراحةً لفرنسا. أغلب العقود المبرمة في البلد لا تنصّ عليها. تحقّق قبل السفر: بدونها تحتاج إلى تأمين حدود."),
             (u"كم يكلّف تأمين الحدود لـ%s؟" % p["nom"],
-             u"ابتداءً من 140 € لمدة 30 يوماً، أي 4,67 € في اليوم، و340 € لمدة 90 يوماً، أي 3,78 € في اليوم، لسيارة حتى 30 حصاناً. و150 € و370 € لما فوق 30 حصاناً. أسعار شاملة الضرائب، بدون رسوم ملف."),
+             u"ابتداءً من 176,90 € لمدة 30 يوماً، أي 5,90 € في اليوم، و378,05 € لمدة 90 يوماً، أي 4,20 € في اليوم، لسيارة حتى 30 حصاناً. و204,01 € و405,30 € لما فوق 30 حصاناً. أسعار شاملة الضرائب، بدون رسوم ملف."),
             (u"هل يمكنني الاكتتاب قبل مغادرة %s؟" % p["nom"],
              u"نعم، وهذا ما ننصح به. تختار تاريخ بدء السريان عند الاكتتاب: اجعله يبدأ يوم نزولك."),
             (u"ما الوثائق المطلوبة؟",
@@ -417,7 +417,7 @@ def textes_ar(c):
         ],
 
         cta_h=u"سيارتك %s، مؤمَّنة في بضع دقائق" % p["adj"],
-        cta_p=u"شهادة فورية عبر البريد الإلكتروني، 30 أو 90 يوماً، ابتداءً من 140 €.",
+        cta_p=u"شهادة فورية عبر البريد الإلكتروني، 30 أو 90 يوماً، ابتداءً من 176,90 €.",
         cta_b=u"⚡ اكتتب عبر الإنترنت",
 
         foot_nav=u"التنقل", foot_lang=u"اللغة / Langue",
